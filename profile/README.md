@@ -9,7 +9,7 @@ Student projects, done the grown-up way: pull requests, code review, CI on three
 
 <br>
 
-![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Svelte](https://img.shields.io/badge/Svelte_5-FF3E00?style=flat-square&logo=svelte&logoColor=white)
@@ -53,19 +53,15 @@ flowchart LR
   <tr>
     <td align="center" width="25%">
       <a href="https://github.com/Rinneway"><img src="https://github.com/Rinneway.png?size=120" width="80" alt=""><br><b>Daniel Tyustin</b></a><br>
-      <sub>Backend & logic</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/MAGVANCHiK"><img src="https://github.com/MAGVANCHiK.png?size=120" width="80" alt=""><br><b>Ivan Blinnikov</b></a><br>
-      <sub>Core (Rust)</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Prefifix"><img src="https://github.com/Prefifix.png?size=120" width="80" alt=""><br><b>Ilya Kolesnikov</b></a><br>
-      <sub>Frontend</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/appolsmirnykh-ship-it"><img src="https://github.com/appolsmirnykh-ship-it.png?size=120" width="80" alt=""><br><b>Polina Smirnykh</b></a><br>
-      <sub>Design</sub>
     </td>
   </tr>
 </table>
